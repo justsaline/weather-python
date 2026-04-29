@@ -3,7 +3,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from routes.chat import router as chat_router
 from routes.suggestions import router as suggestions_router
 
-app = FastAPI(title="AtmoSphere API", version="1.0.0")
+app = FastAPI(title="Weather App API", version="1.0.0")
 
 app.add_middleware(
     CORSMiddleware,

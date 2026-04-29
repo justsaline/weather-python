@@ -114,7 +114,7 @@ export default function App() {
               <Menu size={20} className="text-primary" />
             </button>
             <h1 className="text-xl font-bold bg-gradient-to-r from-blue-500 to-cyan-500 bg-clip-text text-transparent flex items-center gap-1.5 hidden sm:flex">
-              <span className="text-2xl pt-0.5">☁️</span> AtmoSphere
+              <span className="text-2xl pt-0.5">☁️</span> Weather App
             </h1>
           </div>
 

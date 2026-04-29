@@ -22,7 +22,7 @@ export const useWeatherStore = create(
 
       // Theme
       theme: typeof window !== 'undefined'
-        ? (localStorage.getItem('atmosphere-theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'))
+        ? (localStorage.getItem('weatherapp-theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'))
         : 'dark',
       setTheme: (t) => {
         set({ theme: t });
@@ -136,7 +136,7 @@ export const useWeatherStore = create(
       },
     }),
     {
-      name: 'atmosphere-store',
+      name: 'weatherapp-store',
       partialize: (state) => ({
         bookmarks: state.bookmarks,
         recentSearches: state.recentSearches,

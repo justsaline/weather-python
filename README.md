@@ -1,4 +1,4 @@
-# AtmoSphere
+# Weather App
 
 A responsive, full-stack weather web application with real-time data, interactive maps, and AI-powered insights.
 
@@ -22,7 +22,7 @@ A responsive, full-stack weather web application with real-time data, interactiv
 
 ## Folder Structure
 ```
-atmosphere/
+weather-app/
 ├── backend/
 │   ├── main.py
 │   ├── routes/

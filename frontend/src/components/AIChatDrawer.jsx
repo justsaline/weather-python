@@ -63,7 +63,7 @@ export default function AIChatDrawer({ open, onClose }) {
         {/* Header */}
         <div className="flex items-center justify-between p-4 border-b border-black/5 dark:border-white/8">
           <h2 className="flex items-center gap-2 font-semibold text-primary">
-            <Sparkles size={16} className="text-blue-500" /> AtmoSphere AI
+            <Sparkles size={16} className="text-blue-500" /> Weather App AI
           </h2>
           <div className="flex items-center gap-2">
             <button onClick={clearChatHistory} title="Clear chat" className="p-1.5 rounded-lg hover:bg-black/5 dark:hover:bg-white/5 transition-all">
